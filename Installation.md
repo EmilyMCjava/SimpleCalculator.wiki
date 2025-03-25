@@ -13,3 +13,5 @@ Note* if your unsure where it is you can check [here](https://umatechnology.org/
 
 3. Once your in your extensions page click on `load unpacked` then navigate to where you downloaded [SimpleCalculator](https://github.com/EmilyMCjava/SimpleCalculator/releases/tag/v1.1.0) from.
 4. Enjoy!!!
+
+if you want to uninstall it check [Uninstall](https://github.com/EmilyMCjava/SimpleCalculator/wiki/Uninstallation)
