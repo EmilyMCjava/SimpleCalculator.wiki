@@ -1,6 +1,6 @@
 To uninstall this project follow the steps:
 
-1. Go to <browser>://extensions/addons
+1. Go to browser://extensions/addons
 example:
 ```bash
 edge://extension
