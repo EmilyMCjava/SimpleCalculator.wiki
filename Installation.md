@@ -1,7 +1,7 @@
 To install this project follow the steps:
 
 1. Download latest from [releases](https://github.com/EmilyMCjava/SimpleCalculator/releases/tag/v1.1.0) and extract it
-2. Go to <browser>://extensions/addons
+2. Go to browser://extensions/addons
 example:
 ```bash
 edge://extension
