@@ -1,5 +1,3 @@
-## Uninstallation
-
 To uninstall this project follow the steps:
 
 1. Go to <browser>://extensions/addons
