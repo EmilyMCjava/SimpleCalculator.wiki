@@ -13,4 +13,4 @@ Note* if your unsure where it is you can check [here](https://umatechnology.org/
 2. Once your in your extensions page navigate the extension then click `remove`
 3. It is safe to delete the files now from where you installed it from
 
-If you ever want to redownload it check [Installation](https://github.com/EmilyMCjava/SimpleCalculator/wiki/Documentation#installation)
+If you ever want to redownload it check [Installation](https://github.com/EmilyMCjava/SimpleCalculator/wiki/Installation)
