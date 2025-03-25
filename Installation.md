@@ -4,7 +4,7 @@ To install this project follow the steps:
 2. Go to browser://extensions/addons
 example:
 ```bash
-edge://extension
+edge://extensions
 ```
 ```bash
 firefox://addons
